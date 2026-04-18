@@ -1,8 +1,6 @@
 {% extends "base.html" %}
 
 {% block content %}
-    <h1 style="text-align: center;">Company:</h1>
-
     {% load static %}
     <div class="wrapper">
         <div class="card-container">
@@ -157,7 +155,6 @@
             ];
 
             document.getElementById("change-info-button").addEventListener("click", function() {
-                index++;
                 
                 if (!companyNames.length < index){
                     document.getElementById("company-name").textContent = companyNames[index];
@@ -168,11 +165,12 @@
                 else{
                     document.getElementById("company-name").textContent = "No more companies are available at the moment";
                 }
+                index++;
+
 
             });
     
             document.getElementById("change-info-button1").addEventListener("click", function() {
-                    index++;
                     
                     if (!companyNames.length < index){
                         document.getElementById("company-name").textContent = companyNames[index];
@@ -183,6 +181,7 @@
                     else{
                         document.getElementById("company-name").textContent = "No more companies are available at the moment";
                     }
+                    index++;
 
                 });
             }
